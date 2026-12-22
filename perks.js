@@ -1,4 +1,5 @@
 const killerPerks = [
+    "Funny Business", "Kill Spree", "Laughingstock",
     "Celestial Witness", "Hex: Under Your Thumb", "Lay Waste",
     "Barbecue & Chilli", "Corrupt Intervention", "Hex: Ruin", "Pop Goes the Weasel",
     "Tinkerer", "A Nurse's Calling", "Sloppy Butcher", "Thanatophobia",
@@ -33,6 +34,9 @@ const survivorPerks = [
 ];
 
 const iconOverrides = {
+    "Funny Business": "T_UI_iconsPerks_FunnyBusiness",
+    "Kill Spree": "T_UI_iconsPerks_KillSpree",
+    "Laughingstock": "T_UI_iconsPerks_Laughingstock",
     "Celestial Witness": "T_UI_iconsPerks_CelestialWitness",
     "Hex: Under Your Thumb": "T_UI_iconsPerks_HexUnderYourThumb",
     "Lay Waste": "T_UI_iconsPerks_LayWaste",
@@ -162,6 +166,7 @@ window.showTab = function(tab){
     document.getElementById("view-killerperks").style.display = tab === "killerperks" ? "" : "none";
     document.getElementById("view-stats").style.display = tab === "stats" ? "" : "none";
     document.getElementById("view-chase").style.display = tab === "chase" ? "" : "none";
+    document.getElementById("view-experts").style.display = tab === "experts" ? "" : "none";
 
     document.getElementById("tabBtnKillers").classList.toggle("active", tab === "killers");
     document.getElementById("menuBtn").classList.toggle("active", tab !== "killers");
@@ -170,9 +175,14 @@ window.showTab = function(tab){
     document.getElementById("menuItemKillerPerks").classList.toggle("active", tab === "killerperks");
     document.getElementById("menuItemStats").classList.toggle("active", tab === "stats");
     document.getElementById("menuItem1v1").classList.toggle("active", tab === "chase");
+    document.getElementById("menuItemExperts").classList.toggle("active", tab === "experts");
 
     if(tab === "stats" && window.renderStats){
         window.renderStats();
+    }
+
+    if(tab === "experts" && window.renderExperts){
+        window.renderExperts();
     }
 
     closeMenu();
