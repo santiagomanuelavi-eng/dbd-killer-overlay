@@ -55,8 +55,6 @@ loginForm.addEventListener("submit", (e) => {
 });
 
 const killers = [
-    {name:"Art el Payaso", img:"https://deadbydaylight.wiki.gg/images/K45_TheTerrifier_Portrait.png"},
-    {name:"The Judgment", img:"https://deadbydaylight.wiki.gg/images/K44_TheJudgment_Portrait.png"},
     {name:"El Trampero", img:"images/K01_TheTrapper_Portrait.png"},
     {name:"El Espectro", img:"images/K02_TheWraith_Portrait.png"},
     {name:"El Pueblerino", img:"images/K03_TheHillbilly_Portrait.png"},
@@ -99,7 +97,9 @@ const killers = [
     {name:"El Animatrónico", img:"images/K40_TheAnimatronic_Portrait.png"},
     {name:"La Krasue", img:"images/K41_TheKrasue_Portrait.png"},
     {name:"El Primero", img:"images/K42_TheFirst_Portrait.png"},
-{name:"Jason", img:"images/T_UI_K43_TheSlasher_Portrait.png"}
+    {name:"Jason", img:"images/T_UI_K43_TheSlasher_Portrait.png"},
+    {name:"The Judgment", img:"https://deadbydaylight.wiki.gg/images/K44_TheJudgment_Portrait.png"},
+    {name:"Art el Payaso", img:"https://deadbydaylight.wiki.gg/images/K45_TheTerrifier_Portrait.png"}
 ];
 
 window.killersList = killers;
